@@ -1,16 +1,8 @@
-.rodape-contato{margin:22px auto 0;padding:18px 16px;max-width:420px;border:1px solid rgba(239,251,246,.16);border-radius:16px;background:rgba(239,251,246,.05);text-align:center;color:#effbf6}
-.rodape-contato-titulo{margin:0;font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
-.rodape-contato-texto{margin:6px 0 12px;font-size:13px;line-height:1.45;color:rgba(239,251,246,.72)}
-.rodape-contato a.rodape-email{display:inline-flex;align-items:center;gap:10px;max-width:100%;margin:0;padding:8px 16px 8px 8px;border-radius:999px;background:#effbf6;color:#073b3f !important;font-size:14px;font-weight:700;line-height:1.2;text-decoration:none !important;white-space:nowrap;transition:transform .2s ease,box-shadow .2s ease}
-.rodape-contato a.rodape-email:hover{transform:translateY(-1px);box-shadow:0 8px 20px rgba(0,0,0,.25)}
-.rodape-contato a.rodape-email:focus-visible{outline:2px solid #7fe0c2;outline-offset:3px}
-.rodape-email-icone{display:grid;place-items:center;flex:none;width:34px;height:34px;border-radius:50%;background:#0b6b63;color:#fff}
-.rodape-email-icone svg{width:18px;height:18px}
-.rodape-email-texto{color:#073b3f}
-@media (max-width:420px){
-.rodape-contato{padding:16px 10px}
-.rodape-contato a.rodape-email{gap:8px;padding:6px 12px 6px 6px;font-size:12.5px;letter-spacing:-.01em}
-.rodape-email-icone{width:30px;height:30px}
-.rodape-email-icone svg{width:16px;height:16px}
-}
-@media (max-width:340px){.rodape-contato a.rodape-email{font-size:11.5px}}
+.rodape-contato{margin:14px auto 0;font-size:13px;line-height:1.6;color:rgba(239,251,246,.62);text-align:center}
+.rodape-contato-rotulo{margin-right:4px}
+.rodape-contato a.rodape-email{display:inline-flex;align-items:center;gap:6px;margin:0;color:#effbf6 !important;font-weight:600;text-decoration:none;white-space:nowrap;line-height:1.6}
+.rodape-contato a.rodape-email:hover{text-decoration:underline;text-underline-offset:3px}
+.rodape-contato a.rodape-email:focus-visible{outline:2px solid #7fe0c2;outline-offset:3px;border-radius:4px}
+.rodape-email-icone{display:inline-grid;place-items:center;width:15px;height:15px;opacity:.85}
+.rodape-email-icone svg{width:15px;height:15px}
+@media (max-width:420px){.rodape-contato-rotulo{display:block;margin:0}}
